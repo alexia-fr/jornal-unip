@@ -1,0 +1,21 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente e credenciais
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Cobertura de testes
+coverage/
+
+# Arquivos temporários
+*.tmp
+*.bak
+
+# Builds
+dist/

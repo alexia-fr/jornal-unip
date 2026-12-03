@@ -1,0 +1,44 @@
+# Dependências
+node_modules/
+
+# Arquivos de ambiente e credenciais
+.env
+.env.*
+!.env.example
+
+# Builds
+dist/
+build/
+
+# Logs
+logs/
+*.log
+
+# Arquivos temporários
+*.tmp
+*.bak
+
+# Backups do banco de dados
+*.dump
+*.backup
+*.sql.gz
+
+# Certificados e chaves privadas
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Cobertura de testes
+coverage/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+# Scripts locais de manutencao
+backend/scripts/verificarSenha.js
+backend/scripts/redefinirSenhaAdministrador.js
